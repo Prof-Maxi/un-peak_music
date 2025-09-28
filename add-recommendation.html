@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empfehlung hinzufügen | Un:Peak Studios Musik-Empfehlungen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Un:Peak Studios Musik-Empfehlungen</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Wochenempfehlungen</a></li>
+                    <li><a href="monthly-voting.html">Monatliches Voting</a></li>
+                    <li><a href="yearly-voting.html">Jahres-Voting</a></li>
+                    <li><a href="archive.html">Archiv</a></li>
+                    <li><a href="#" class="active">Empfehlung hinzufügen</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Neue Empfehlung hinzufügen</h2>
+                <p>Teile deinen Lieblingssong der Woche mit uns!</p>
+            </div>
+        </section>
+
+        <section class="add-recommendation-section">
+            <div class="container">
+                <form id="recommendation-form" class="recommendation-form">
+                    <div class="form-group">
+                        <label for="song-title">Song Titel*</label>
+                        <input type="text" id="song-title" name="song-title" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="artist">Künstler*</label>
+                        <input type="text" id="artist" name="artist" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="album-cover">Album Cover URL</label>
+                        <input type="url" id="album-cover" name="album-cover" placeholder="https://...">
+                        <p class="form-hint">Lass dieses Feld leer für ein Standard-Cover</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="recommender">Empfohlen von*</label>
+                        <select id="recommender" name="recommender" required>
+                            <option value="">-- Bitte wählen --</option>
+                            <option value="Max">Max</option>
+                            <option value="Johannes">Johannes</option>
+                            <option value="Lukas">Lukas</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Beschreibung*</label>
+                        <textarea id="description" name="description" rows="4" required></textarea>
+                        <p class="form-hint">Warum empfiehlst du diesen Song?</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="submit-button">Empfehlung hinzufügen</button>
+                    </div>
+                </form>
+                
+                <div id="submission-message" class="submission-message hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 20xx Un:Peak Studios</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/add-recommendation.js"></script>
+</body>
+</html>

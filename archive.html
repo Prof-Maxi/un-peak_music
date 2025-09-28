@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archiv | Unsere Musik-Empfehlungen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Un:Peak Studios Musik-Empfehlungen</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Wochenempfehlungen</a></li>
+                    <li><a href="monthly-voting.html">Monatliches Voting</a></li>
+                    <li><a href="yearly-voting.html">Jahres-Voting</a></li>
+                    <li><a href="#" class="active">Archiv</a></li>
+                    <li><a href="add-recommendation.html">Empfehlung hinzufügen</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Archiv</h2>
+                <p>Entdecke alle unsere vergangenen Empfehlungen und Voting-Ergebnisse.</p>
+            </div>
+        </section>
+
+        <section class="archive-section">
+            <div class="container">
+                <div class="archive-filters">
+                    <h3>Filter</h3>
+                    <div class="filter-controls">
+                        <select id="year-filter">
+                            <option value="all">Alle Jahre</option>
+                            <option value="2023">2023</option>
+                        </select>
+                        <select id="month-filter">
+                            <option value="all">Alle Monate</option>
+                            <option value="1">Januar</option>
+                            <option value="2">Februar</option>
+                            <option value="3">März</option>
+                            <option value="4">April</option>
+                            <option value="5">Mai</option>
+                            <option value="6">Juni</option>
+                            <option value="7">Juli</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">Oktober</option>
+                            <option value="11">November</option>
+                            <option value="12">Dezember</option>
+                        </select>
+                        <select id="recommender-filter">
+                            <option value="all">Alle Empfehler</option>
+                            <option value="Max">Max</option>
+                            <option value="Alex">Alex</option>
+                            <option value="Tom">Tom</option>
+                        </select>
+                        <button id="apply-filter" class="vote-button">Filter anwenden</button>
+                    </div>
+                </div>
+
+                <div class="archive-results">
+                    <h3>Ergebnisse</h3>
+                    <div id="archive-container" class="recommendations">
+                        <!-- Archiv-Einträge werden dynamisch mit JavaScript eingefügt -->
+                    </div>
+                </div>
+
+                <div class="archive-stats">
+                    <h3>Statistiken</h3>
+                    <div class="stats-container">
+                        <div class="stat-card">
+                            <h4>Beliebtester Künstler</h4>
+                            <p id="top-artist">-</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Meiste Empfehlungen von</h4>
+                            <p id="top-recommender">-</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Beliebtestes Genre</h4>
+                            <p id="top-genre">-</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 20xx Un:Peak Studios</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/archive.js"></script>
+</body>
+</html>
